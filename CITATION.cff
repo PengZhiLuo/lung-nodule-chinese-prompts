@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, the locked prompts or the result tables, please cite this archive and the OSF registration."
+type: software
+title: "Chinese clinical terminology prompts for CT pulmonary nodule segmentation: code, locked prompts and result tables"
+version: "1.0.0"
+date-released: "2026-12-20"
+authors:
+  - family-names: Luo
+    given-names: Pengzhi
+    orcid: "https://orcid.org/0009-0005-5978-166X"
+  - family-names: Huang
+    given-names: Xiaoqi
+license: MIT
+repository-code: "https://github.com/PengZhiLuo/lung-nodule-chinese-prompts"
+identifiers:
+  - type: doi
+    value: "10.17605/OSF.IO/KG3V4"
+    description: "OSF pre-registration (protocol, locked prompts, analysis plan)"
+keywords:
+  - lung nodule
+  - chest CT
+  - Chinese clinical terminology
+  - text-prompted segmentation
+  - foundation model

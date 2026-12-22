@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+Pillow
+SimpleITK
+tqdm

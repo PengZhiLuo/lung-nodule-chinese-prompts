@@ -1,0 +1,1194 @@
+{
+ "primary": {
+  "sam3": {
+   "n": 300,
+   "mean": 0.21117513587954606,
+   "sd": 0.25289182503157154,
+   "ci95": [
+    0.18424027884465158,
+    0.2399986182408903
+   ],
+   "median": 0.07137690656471568,
+   "p_wilcoxon": 1.2368030756379963e-38,
+   "n_pos": 234,
+   "n_neg": 63,
+   "n_zero": 3,
+   "pairs": [
+    {
+     "en": "E1",
+     "zh": "C1",
+     "mean": 0.029112254174537763,
+     "sd": 0.14251201216054984,
+     "p": 0.13723369951543843,
+     "ci95": [
+      0.014370595003481663,
+      0.046361228769109995
+     ],
+     "q_bh": 0.13723369951543843
+    },
+    {
+     "en": "E2",
+     "zh": "C2",
+     "mean": 0.31824865999041047,
+     "sd": 0.36979954906718565,
+     "p": 3.0863777206218008e-34,
+     "ci95": [
+      0.2761803349197484,
+      0.3600606197185362
+     ],
+     "q_bh": 1.5431888603109004e-33
+    },
+    {
+     "en": "E3",
+     "zh": "C3",
+     "mean": 0.1814899613435451,
+     "sd": 0.3227974313695054,
+     "p": 9.103475905869711e-06,
+     "ci95": [
+      0.14475385470092758,
+      0.21825230134276835
+     ],
+     "q_bh": 1.1379344882337138e-05
+    },
+    {
+     "en": "E4",
+     "zh": "C4",
+     "mean": 0.3073844532530462,
+     "sd": 0.35866011984667107,
+     "p": 7.501805115447454e-32,
+     "ci95": [
+      0.2677017725176685,
+      0.34826918082734676
+     ],
+     "q_bh": 1.8754512788618634e-31
+    },
+    {
+     "en": "E5",
+     "zh": "C5",
+     "mean": 0.21964035063619083,
+     "sd": 0.3213852266092571,
+     "p": 2.962617383309783e-20,
+     "ci95": [
+      0.1846111850534167,
+      0.25648659324117123
+     ],
+     "q_bh": 4.9376956388496373e-20
+    }
+   ]
+  },
+  "medsam3": {
+   "n": 300,
+   "mean": 0.011746534415817002,
+   "sd": 0.0445211337083085,
+   "ci95": [
+    0.006737151632069702,
+    0.016770412634729004
+   ],
+   "median": 0.00219513151067704,
+   "p_wilcoxon": 1.1534871262638863e-32,
+   "n_pos": 263,
+   "n_neg": 32,
+   "n_zero": 5,
+   "pairs": [
+    {
+     "en": "E1",
+     "zh": "C1",
+     "mean": -0.0038707564391009153,
+     "sd": 0.057033974066668436,
+     "p": 0.00014638379658552965,
+     "ci95": [
+      -0.01111204257056987,
+      0.0014311174955111785
+     ],
+     "q_bh": 0.00014638379658552965
+    },
+    {
+     "en": "E2",
+     "zh": "C2",
+     "mean": 0.0049418726273931,
+     "sd": 0.014812030812365203,
+     "p": 1.0183199741214348e-20,
+     "ci95": [
+      0.003348031699401185,
+      0.00660815567188536
+     ],
+     "q_bh": 1.2728999676517936e-20
+    },
+    {
+     "en": "E3",
+     "zh": "C3",
+     "mean": 0.0007247631574457144,
+     "sd": 0.05418537284122651,
+     "p": 4.0794303179096084e-21,
+     "ci95": [
+      -0.006043222898754792,
+      0.005337027945259532
+     ],
+     "q_bh": 6.799050529849347e-21
+    },
+    {
+     "en": "E4",
+     "zh": "C4",
+     "mean": 0.007816748194670209,
+     "sd": 0.01680915462092415,
+     "p": 1.224031721576348e-25,
+     "ci95": [
+      0.005993467589756095,
+      0.009789783805807573
+     ],
+     "q_bh": 6.1201586078817405e-25
+    },
+    {
+     "en": "E5",
+     "zh": "C5",
+     "mean": 0.04912004453867691,
+     "sd": 0.17325552352864548,
+     "p": 2.3524761741427942e-22,
+     "ci95": [
+      0.03051315062926773,
+      0.07112240084772936
+     ],
+     "q_bh": 5.881190435356985e-22
+    }
+   ]
+  },
+  "joey_medsam3": {
+   "n": 300,
+   "mean": 0.29966286782649776,
+   "sd": 0.15302269071203564,
+   "ci95": [
+    0.2830988615313519,
+    0.3170416776579776
+   ],
+   "median": 0.30956430048449024,
+   "p_wilcoxon": 1.6039625188547242e-50,
+   "n_pos": 294,
+   "n_neg": 5,
+   "n_zero": 1,
+   "pairs": [
+    {
+     "en": "E1",
+     "zh": "C1",
+     "mean": 0.21823986719550212,
+     "sd": 0.30784672567561444,
+     "p": 2.1051031331206654e-31,
+     "ci95": [
+      0.1861553192279368,
+      0.2548858294625024
+     ],
+     "q_bh": 2.631378916400832e-31
+    },
+    {
+     "en": "E2",
+     "zh": "C2",
+     "mean": 0.30258161051921745,
+     "sd": 0.3196396435420998,
+     "p": 3.681405246039972e-42,
+     "ci95": [
+      0.26754027504426614,
+      0.3399916624794068
+     ],
+     "q_bh": 6.13567541006662e-42
+    },
+    {
+     "en": "E3",
+     "zh": "C3",
+     "mean": -0.1261653355612511,
+     "sd": 0.2733612799558379,
+     "p": 9.185169611411608e-15,
+     "ci95": [
+      -0.15766032166130128,
+      -0.09503145128482969
+     ],
+     "q_bh": 9.185169611411608e-15
+    },
+    {
+     "en": "E4",
+     "zh": "C4",
+     "mean": 0.5684801304238211,
+     "sd": 0.3132391553675606,
+     "p": 1.3869437811553881e-49,
+     "ci95": [
+      0.5315855047103908,
+      0.6040503416245949
+     ],
+     "q_bh": 6.93471890577694e-49
+    },
+    {
+     "en": "E5",
+     "zh": "C5",
+     "mean": 0.5351780665551991,
+     "sd": 0.32749302858905394,
+     "p": 1.637710986389597e-47,
+     "ci95": [
+      0.4983138133463354,
+      0.5711957219604328
+     ],
+     "q_bh": 4.0942774659739926e-47
+    }
+   ]
+  }
+ },
+ "h2": {
+  "sam3": {
+   "attr_mean": 0.317991993308711,
+   "attr_ci": [
+    0.2762184105687026,
+    0.3580833755625178
+   ],
+   "atom_mean": 0.21117513587954606,
+   "atom_ci": [
+    0.18178544918970418,
+    0.24036723329969614
+   ],
+   "diff_mean": 0.10681685742916493,
+   "diff_ci": [
+    0.0884656188827531,
+    0.1249326827158457
+   ],
+   "p_wilcoxon": 4.1985737167580124e-17,
+   "phr": 0.6333333333333333
+  },
+  "medsam3": {
+   "attr_mean": 0.0018783921936173158,
+   "attr_ci": [
+    -0.003184896226611021,
+    0.005736502623615613
+   ],
+   "atom_mean": 0.011746534415817002,
+   "atom_ci": [
+    0.006546690222344671,
+    0.016753697831642746
+   ],
+   "diff_mean": -0.009868142222199687,
+   "diff_ci": [
+    -0.014575747663092543,
+    -0.005740939825275267
+   ],
+   "p_wilcoxon": 0.44244578954948,
+   "phr": 0.5066666666666667
+  },
+  "joey_medsam3": {
+   "attr_mean": 0.24738932818192041,
+   "attr_ci": [
+    0.2219672508521729,
+    0.2726130595049397
+   ],
+   "atom_mean": 0.29966286782649776,
+   "atom_ci": [
+    0.2822792329397844,
+    0.31739060044732054
+   ],
+   "diff_mean": -0.05227353964457734,
+   "diff_ci": [
+    -0.08112171536690754,
+    -0.0236336467626681
+   ],
+   "p_wilcoxon": 0.0001571751871955051,
+   "phr": 0.4033333333333333
+  }
+ },
+ "h3": {
+  "sam3": [
+   0.21117513587954606,
+   [
+    0.18424027884465158,
+    0.2399986182408903
+   ]
+  ],
+  "medsam3": [
+   0.011746534415817002,
+   [
+    0.006737151632069702,
+    0.016770412634729004
+   ]
+  ],
+  "joey_medsam3": [
+   0.29966286782649776,
+   [
+    0.2830988615313519,
+    0.3170416776579776
+   ]
+  ]
+ },
+ "h4": {
+  "sam3": {
+   "n": 300,
+   "box_dice": 0.9104983571130278,
+   "box_dice_sd": 0.03836498552495835,
+   "box_detect": 1.0,
+   "text_dice_mean": 0.06377537885254922,
+   "text_dice_all_case_mean": 0.06377537885254922,
+   "gain_vs_alltext_meancase": 0.8467229782604787,
+   "n_cases_all20_text_zero": 3,
+   "n_cases_text_det_any": 215,
+   "n_empty_case_prompt_records": 1505,
+   "rescue_rate_empty_records": 1.0,
+   "rescue_ci": [
+    0.9974540341543262,
+    1.0
+   ],
+   "box_ge_0_5": 1.0,
+   "box_ge_0_8": 0.98,
+   "text_ge_0_5": 0.0
+  },
+  "medsam3": {
+   "n": 300,
+   "box_dice": 0.8962720328265745,
+   "box_dice_sd": 0.03978600264434475,
+   "box_detect": 1.0,
+   "text_dice_mean": 0.008245710085988237,
+   "text_dice_all_case_mean": 0.008245710085988237,
+   "gain_vs_alltext_meancase": 0.8880263227405865,
+   "n_cases_all20_text_zero": 3,
+   "n_cases_text_det_any": 56,
+   "n_empty_case_prompt_records": 3798,
+   "rescue_rate_empty_records": 1.0,
+   "rescue_ci": [
+    0.9989895794282054,
+    1.0
+   ],
+   "box_ge_0_5": 1.0,
+   "box_ge_0_8": 0.9666666666666667,
+   "text_ge_0_5": 0.0
+  }
+ },
+ "groups": [
+  {
+   "model": "joey_medsam3",
+   "group": "A_en_atomic",
+   "n": 1500,
+   "dice_mean": 0.5233,
+   "dice_sd": 0.3444,
+   "det": 0.856
+  },
+  {
+   "model": "joey_medsam3",
+   "group": "B_zh_atomic",
+   "n": 1500,
+   "dice_mean": 0.2236,
+   "dice_sd": 0.3378,
+   "det": 0.404
+  },
+  {
+   "model": "joey_medsam3",
+   "group": "C_zh_attribute",
+   "n": 1500,
+   "dice_mean": 0.44,
+   "dice_sd": 0.3556,
+   "det": 0.78
+  },
+  {
+   "model": "joey_medsam3",
+   "group": "D_mixed",
+   "n": 1500,
+   "dice_mean": 0.5186,
+   "dice_sd": 0.3362,
+   "det": 0.8753
+  },
+  {
+   "model": "medsam3",
+   "group": "A_en_atomic",
+   "n": 1500,
+   "dice_mean": 0.0165,
+   "dice_sd": 0.0813,
+   "det": 0.0347
+  },
+  {
+   "model": "medsam3",
+   "group": "B_zh_atomic",
+   "n": 1500,
+   "dice_mean": 0.0047,
+   "dice_sd": 0.0387,
+   "det": 0.0107
+  },
+  {
+   "model": "medsam3",
+   "group": "C_zh_attribute",
+   "n": 1500,
+   "dice_mean": 0.0064,
+   "dice_sd": 0.0546,
+   "det": 0.016
+  },
+  {
+   "model": "medsam3",
+   "group": "D_mixed",
+   "n": 1500,
+   "dice_mean": 0.0053,
+   "dice_sd": 0.0453,
+   "det": 0.016
+  },
+  {
+   "model": "sam3",
+   "group": "A_en_atomic",
+   "n": 1500,
+   "dice_mean": 0.224,
+   "dice_sd": 0.3384,
+   "det": 0.4627
+  },
+  {
+   "model": "sam3",
+   "group": "B_zh_atomic",
+   "n": 1500,
+   "dice_mean": 0.0128,
+   "dice_sd": 0.0678,
+   "det": 0.0293
+  },
+  {
+   "model": "sam3",
+   "group": "C_zh_attribute",
+   "n": 1500,
+   "dice_mean": 0.0081,
+   "dice_sd": 0.015,
+   "det": 0.004
+  },
+  {
+   "model": "sam3",
+   "group": "D_mixed",
+   "n": 1500,
+   "dice_mean": 0.0102,
+   "dice_sd": 0.0438,
+   "det": 0.0233
+  }
+ ],
+ "detection": {
+  "sam3": [
+   {
+    "en": "E1",
+    "zh": "C1",
+    "det_en": 0.19333333333333333,
+    "det_zh": 0.006666666666666667,
+    "b": 56,
+    "c": 0,
+    "p_exact": 2.7755575615628914e-17
+   },
+   {
+    "en": "E2",
+    "zh": "C2",
+    "det_en": 0.6433333333333333,
+    "det_zh": 0.0033333333333333335,
+    "b": 192,
+    "c": 0,
+    "p_exact": 3.1861838222649046e-58
+   },
+   {
+    "en": "E3",
+    "zh": "C3",
+    "det_en": 0.34,
+    "det_zh": 0.0,
+    "b": 102,
+    "c": 0,
+    "p_exact": 3.944304526105059e-31
+   },
+   {
+    "en": "E4",
+    "zh": "C4",
+    "det_en": 0.6233333333333333,
+    "det_zh": 0.0,
+    "b": 187,
+    "c": 0,
+    "p_exact": 1.0195788231247695e-56
+   },
+   {
+    "en": "E5",
+    "zh": "C5",
+    "det_en": 0.5133333333333333,
+    "det_zh": 0.13666666666666666,
+    "b": 114,
+    "c": 1,
+    "p_exact": 5.585196838722984e-33
+   }
+  ],
+  "medsam3": [
+   {
+    "en": "E1",
+    "zh": "C1",
+    "det_en": 0.006666666666666667,
+    "det_zh": 0.023333333333333334,
+    "b": 0,
+    "c": 5,
+    "p_exact": 0.0625
+   },
+   {
+    "en": "E2",
+    "zh": "C2",
+    "det_en": 0.0,
+    "det_zh": 0.006666666666666667,
+    "b": 0,
+    "c": 2,
+    "p_exact": 0.5
+   },
+   {
+    "en": "E3",
+    "zh": "C3",
+    "det_en": 0.0,
+    "det_zh": 0.01,
+    "b": 0,
+    "c": 3,
+    "p_exact": 0.25
+   },
+   {
+    "en": "E4",
+    "zh": "C4",
+    "det_en": 0.0,
+    "det_zh": 0.006666666666666667,
+    "b": 0,
+    "c": 2,
+    "p_exact": 0.5
+   },
+   {
+    "en": "E5",
+    "zh": "C5",
+    "det_en": 0.16666666666666666,
+    "det_zh": 0.006666666666666667,
+    "b": 49,
+    "c": 1,
+    "p_exact": 9.059419880941277e-14
+   }
+  ],
+  "joey_medsam3": [
+   {
+    "en": "E1",
+    "zh": "C1",
+    "det_en": 0.6633333333333333,
+    "det_zh": 0.23,
+    "b": 134,
+    "c": 4,
+    "p_exact": 8.552879677427434e-35
+   },
+   {
+    "en": "E2",
+    "zh": "C2",
+    "det_en": 0.97,
+    "det_zh": 0.75,
+    "b": 68,
+    "c": 2,
+    "p_exact": 4.211447813748381e-18
+   },
+   {
+    "en": "E3",
+    "zh": "C3",
+    "det_en": 0.8133333333333334,
+    "det_zh": 0.89,
+    "b": 9,
+    "c": 32,
+    "p_exact": 0.000430857042374555
+   },
+   {
+    "en": "E4",
+    "zh": "C4",
+    "det_en": 0.9566666666666667,
+    "det_zh": 0.1,
+    "b": 257,
+    "c": 0,
+    "p_exact": 8.636168555094445e-78
+   },
+   {
+    "en": "E5",
+    "zh": "C5",
+    "det_en": 0.8766666666666667,
+    "det_zh": 0.05,
+    "b": 248,
+    "c": 0,
+    "p_exact": 4.421718300208356e-75
+   }
+  ]
+ },
+ "clinical": {
+  "sam3": {
+   "rel_err_median": 13.39296201754259,
+   "gt25_rate": 0.9503333333333334,
+   "band_change_rate": 0.6785,
+   "shift2mm_rate": 0.971,
+   "band_change_rate_solid": 0.6854700854700855
+  },
+  "medsam3": {
+   "rel_err_median": 7.666075074310721,
+   "gt25_rate": 0.912,
+   "band_change_rate": 0.6786666666666666,
+   "shift2mm_rate": 0.9691666666666666,
+   "band_change_rate_solid": 0.6865384615384615
+  },
+  "joey_medsam3": {
+   "rel_err_median": 1.8415581512008048,
+   "gt25_rate": 0.5403333333333333,
+   "band_change_rate": 0.48966666666666664,
+   "shift2mm_rate": 0.6871666666666667,
+   "band_change_rate_solid": 0.5166666666666667
+  }
+ },
+ "overall": {
+  "sam3": {
+   "mean_dice_overall": 0.06377537885254922,
+   "case_mean_dice": 0.06377537885254922,
+   "case_mean_ci": [
+    0.05567098014777029,
+    0.07190076436543497
+   ],
+   "detection_rate_overall": 0.12983333333333333,
+   "hd95_mean_detected": 81.99675632023798
+  },
+  "medsam3": {
+   "mean_dice_overall": 0.008245710085988237,
+   "case_mean_dice": 0.008245710085988237,
+   "case_mean_ci": [
+    0.005639745369541686,
+    0.01190158201677542
+   ],
+   "detection_rate_overall": 0.019333333333333334,
+   "hd95_mean_detected": 114.10152584942105
+  },
+  "joey_medsam3": {
+   "mean_dice_overall": 0.42636275437041754,
+   "case_mean_dice": 0.42636275437041754,
+   "case_mean_ci": [
+    0.3979174897891776,
+    0.45518611179956986
+   ],
+   "detection_rate_overall": 0.7288333333333333,
+   "hd95_mean_detected": 63.992844753968186
+  }
+ },
+ "prompt_stats": [
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C1",
+   "prompt_text": "结节",
+   "group": "B_zh_atomic",
+   "dice": 0.1167,
+   "det": 0.23,
+   "hd95": 139.2122
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C10",
+   "prompt_text": "右肺上叶结节",
+   "group": "C_zh_attribute",
+   "dice": 0.4146,
+   "det": 0.7467,
+   "hd95": 86.5917
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C2",
+   "prompt_text": "肺结节",
+   "group": "B_zh_atomic",
+   "dice": 0.3848,
+   "det": 0.75,
+   "hd95": 91.7129
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C3",
+   "prompt_text": "肺部结节",
+   "group": "B_zh_atomic",
+   "dice": 0.5519,
+   "det": 0.89,
+   "hd95": 65.8344
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C4",
+   "prompt_text": "病灶",
+   "group": "B_zh_atomic",
+   "dice": 0.0453,
+   "det": 0.1,
+   "hd95": 145.6231
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C5",
+   "prompt_text": "肿瘤",
+   "group": "B_zh_atomic",
+   "dice": 0.0192,
+   "det": 0.05,
+   "hd95": 164.598
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C6",
+   "prompt_text": "磨玻璃结节",
+   "group": "C_zh_attribute",
+   "dice": 0.4575,
+   "det": 0.83,
+   "hd95": 83.8784
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C7",
+   "prompt_text": "带毛刺的肺结节",
+   "group": "C_zh_attribute",
+   "dice": 0.4982,
+   "det": 0.87,
+   "hd95": 75.4218
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C8",
+   "prompt_text": "胸膜下结节",
+   "group": "C_zh_attribute",
+   "dice": 0.5176,
+   "det": 0.85,
+   "hd95": 68.3993
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "C9",
+   "prompt_text": "实性肺结节",
+   "group": "C_zh_attribute",
+   "dice": 0.3123,
+   "det": 0.6033,
+   "hd95": 89.2789
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "E1",
+   "prompt_text": "nodule",
+   "group": "A_en_atomic",
+   "dice": 0.335,
+   "det": 0.6633,
+   "hd95": 94.0033
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "E2",
+   "prompt_text": "lung nodule",
+   "group": "A_en_atomic",
+   "dice": 0.6874,
+   "det": 0.97,
+   "hd95": 52.3396
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "E3",
+   "prompt_text": "pulmonary nodule",
+   "group": "A_en_atomic",
+   "dice": 0.4257,
+   "det": 0.8133,
+   "hd95": 85.2401
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "E4",
+   "prompt_text": "lesion",
+   "group": "A_en_atomic",
+   "dice": 0.6138,
+   "det": 0.9567,
+   "hd95": 59.236
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "E5",
+   "prompt_text": "tumor",
+   "group": "A_en_atomic",
+   "dice": 0.5543,
+   "det": 0.8767,
+   "hd95": 73.3843
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "M1",
+   "prompt_text": "肺结节 nodule",
+   "group": "D_mixed",
+   "dice": 0.523,
+   "det": 0.8733,
+   "hd95": 71.0318
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "M2",
+   "prompt_text": "ground-glass nodule 磨玻璃结节",
+   "group": "D_mixed",
+   "dice": 0.475,
+   "det": 0.8267,
+   "hd95": 79.9876
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "M3",
+   "prompt_text": "右肺上叶磨玻璃结节",
+   "group": "D_mixed",
+   "dice": 0.5,
+   "det": 0.8533,
+   "hd95": 75.6497
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "M4",
+   "prompt_text": "直径大于5mm的肺结节",
+   "group": "D_mixed",
+   "dice": 0.5221,
+   "det": 0.9033,
+   "hd95": 69.9206
+  },
+  {
+   "model": "joey_medsam3",
+   "prompt_id": "M5",
+   "prompt_text": "肺内小结节伴毛刺",
+   "group": "D_mixed",
+   "dice": 0.5729,
+   "det": 0.92,
+   "hd95": 64.4443
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C1",
+   "prompt_text": "结节",
+   "group": "B_zh_atomic",
+   "dice": 0.0078,
+   "det": 0.0233,
+   "hd95": 134.4009
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C10",
+   "prompt_text": "右肺上叶结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0163,
+   "det": 0.04,
+   "hd95": 129.8112
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C2",
+   "prompt_text": "肺结节",
+   "group": "B_zh_atomic",
+   "dice": 0.0034,
+   "det": 0.0067,
+   "hd95": 145.5175
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C3",
+   "prompt_text": "肺部结节",
+   "group": "B_zh_atomic",
+   "dice": 0.006,
+   "det": 0.01,
+   "hd95": 137.3215
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C4",
+   "prompt_text": "病灶",
+   "group": "B_zh_atomic",
+   "dice": 0.002,
+   "det": 0.0067,
+   "hd95": 141.2045
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C5",
+   "prompt_text": "肿瘤",
+   "group": "B_zh_atomic",
+   "dice": 0.0045,
+   "det": 0.0067,
+   "hd95": 157.396
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C6",
+   "prompt_text": "磨玻璃结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0052,
+   "det": 0.0167,
+   "hd95": 133.8774
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C7",
+   "prompt_text": "带毛刺的肺结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0034,
+   "det": 0.0033,
+   "hd95": 150.9619
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C8",
+   "prompt_text": "胸膜下结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0053,
+   "det": 0.0133,
+   "hd95": 133.3988
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "C9",
+   "prompt_text": "实性肺结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0021,
+   "det": 0.0067,
+   "hd95": 139.0971
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "E1",
+   "prompt_text": "nodule",
+   "group": "A_en_atomic",
+   "dice": 0.0039,
+   "det": 0.0067,
+   "hd95": 153.1546
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "E2",
+   "prompt_text": "lung nodule",
+   "group": "A_en_atomic",
+   "dice": 0.0083,
+   "det": 0.0,
+   "hd95": 163.1385
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "E3",
+   "prompt_text": "pulmonary nodule",
+   "group": "A_en_atomic",
+   "dice": 0.0067,
+   "det": 0.0,
+   "hd95": 167.4755
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "E4",
+   "prompt_text": "lesion",
+   "group": "A_en_atomic",
+   "dice": 0.0098,
+   "det": 0.0,
+   "hd95": 155.3662
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "E5",
+   "prompt_text": "tumor",
+   "group": "A_en_atomic",
+   "dice": 0.0536,
+   "det": 0.1667,
+   "hd95": 153.7574
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "M1",
+   "prompt_text": "肺结节 nodule",
+   "group": "D_mixed",
+   "dice": 0.0028,
+   "det": 0.0067,
+   "hd95": 147.0161
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "M2",
+   "prompt_text": "ground-glass nodule 磨玻璃结节",
+   "group": "D_mixed",
+   "dice": 0.0053,
+   "det": 0.0133,
+   "hd95": 132.9048
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "M3",
+   "prompt_text": "右肺上叶磨玻璃结节",
+   "group": "D_mixed",
+   "dice": 0.0062,
+   "det": 0.0267,
+   "hd95": 131.724
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "M4",
+   "prompt_text": "直径大于5mm的肺结节",
+   "group": "D_mixed",
+   "dice": 0.0055,
+   "det": 0.0133,
+   "hd95": 133.0521
+  },
+  {
+   "model": "medsam3",
+   "prompt_id": "M5",
+   "prompt_text": "肺内小结节伴毛刺",
+   "group": "D_mixed",
+   "dice": 0.0069,
+   "det": 0.02,
+   "hd95": 136.5269
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C1",
+   "prompt_text": "结节",
+   "group": "B_zh_atomic",
+   "dice": 0.0071,
+   "det": 0.0067,
+   "hd95": 165.708
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C10",
+   "prompt_text": "右肺上叶结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0082,
+   "det": 0.0033,
+   "hd95": 160.1591
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C2",
+   "prompt_text": "肺结节",
+   "group": "B_zh_atomic",
+   "dice": 0.0079,
+   "det": 0.0033,
+   "hd95": 167.4895
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C3",
+   "prompt_text": "肺部结节",
+   "group": "B_zh_atomic",
+   "dice": 0.0067,
+   "det": 0.0,
+   "hd95": 163.7059
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C4",
+   "prompt_text": "病灶",
+   "group": "B_zh_atomic",
+   "dice": 0.0039,
+   "det": 0.0,
+   "hd95": 203.654
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C5",
+   "prompt_text": "肿瘤",
+   "group": "B_zh_atomic",
+   "dice": 0.0383,
+   "det": 0.1367,
+   "hd95": 160.648
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C6",
+   "prompt_text": "磨玻璃结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0072,
+   "det": 0.0,
+   "hd95": 168.0542
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C7",
+   "prompt_text": "带毛刺的肺结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0081,
+   "det": 0.0033,
+   "hd95": 162.9078
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C8",
+   "prompt_text": "胸膜下结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0091,
+   "det": 0.0067,
+   "hd95": 162.5321
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "C9",
+   "prompt_text": "实性肺结节",
+   "group": "C_zh_attribute",
+   "dice": 0.0079,
+   "det": 0.0067,
+   "hd95": 158.3957
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "E1",
+   "prompt_text": "nodule",
+   "group": "A_en_atomic",
+   "dice": 0.0362,
+   "det": 0.1933,
+   "hd95": 170.9324
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "E2",
+   "prompt_text": "lung nodule",
+   "group": "A_en_atomic",
+   "dice": 0.3261,
+   "det": 0.6433,
+   "hd95": 101.0007
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "E3",
+   "prompt_text": "pulmonary nodule",
+   "group": "A_en_atomic",
+   "dice": 0.1882,
+   "det": 0.34,
+   "hd95": 105.0842
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "E4",
+   "prompt_text": "lesion",
+   "group": "A_en_atomic",
+   "dice": 0.3113,
+   "det": 0.6233,
+   "hd95": 104.8732
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "E5",
+   "prompt_text": "tumor",
+   "group": "A_en_atomic",
+   "dice": 0.258,
+   "det": 0.5133,
+   "hd95": 108.1871
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "M1",
+   "prompt_text": "肺结节 nodule",
+   "group": "D_mixed",
+   "dice": 0.0072,
+   "det": 0.0,
+   "hd95": 166.1532
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "M2",
+   "prompt_text": "ground-glass nodule 磨玻璃结节",
+   "group": "D_mixed",
+   "dice": 0.0199,
+   "det": 0.1,
+   "hd95": 174.5626
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "M3",
+   "prompt_text": "右肺上叶磨玻璃结节",
+   "group": "D_mixed",
+   "dice": 0.0072,
+   "det": 0.0067,
+   "hd95": 160.8363
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "M4",
+   "prompt_text": "直径大于5mm的肺结节",
+   "group": "D_mixed",
+   "dice": 0.0088,
+   "det": 0.0067,
+   "hd95": 160.7948
+  },
+  {
+   "model": "sam3",
+   "prompt_id": "M5",
+   "prompt_text": "肺内小结节伴毛刺",
+   "group": "D_mixed",
+   "dice": 0.0082,
+   "det": 0.0033,
+   "hd95": 171.6748
+  }
+ ]
+}
