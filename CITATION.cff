@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, the locked prompts or the result tables, please cite this archive and the OSF registration."
 type: software
 title: "Chinese clinical terminology prompts for CT pulmonary nodule segmentation: code, locked prompts and result tables"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.1.0"
+date-released: "2026-12-25"
 authors:
   - family-names: Luo
     given-names: Pengzhi
@@ -12,7 +12,11 @@ authors:
     given-names: Xiaoqi
 license: MIT
 repository-code: "https://github.com/PengZhiLuo/lung-nodule-chinese-prompts"
+doi: "10.5281/zenodo.25530919"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25530919"
+    description: "Zenodo concept DOI; archived releases v1.0.0 (version DOI 10.5281/zenodo.25530920) and v1.1.0"
   - type: doi
     value: "10.17605/OSF.IO/KG3V4"
     description: "OSF pre-registration (protocol, locked prompts, analysis plan)"
