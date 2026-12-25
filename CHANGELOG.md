@@ -7,9 +7,9 @@ correction; results reported in OSF Update 3).
 
 ### New results
 
-- **External validation (LNDb training set, 111 scans; 6,660 records).** `results/external_lndb/`
-  contains `raw_results_external.csv`, `external_summary.csv`, `external_vs_main.csv`,
-  `external_pairs.csv`, `external_summary.json` and `samples_lndb.csv`.
+- **External validation (LNDb training set, 111 scans; 6,660 records).** Stored flat in `results/`:
+  `raw_results_external.csv`, `external_summary.csv`, `external_summary.json`, `external_vs_main.csv`,
+  `external_pairs.csv` and `samples_lndb.csv`.
   Case-mean Dice: MedSAM3-v1 0.299, SAM 3 0.028, Medical SAM3 0.001; paired English–Chinese
   differences 0.201, 0.099 and 0.003 (all p < 0.001); prompt ranking preserved (ρ = 0.964 and
   0.851 for MedSAM3-v1 and SAM 3).

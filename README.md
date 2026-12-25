@@ -63,7 +63,6 @@ review. Cite this archive and the OSF protocol if you use the code, prompts or r
 │   ├── metrics.py            # Dice, IoU, HD95, detection helpers
 │   └── README_zh.md          # detailed set-up notes (Chinese)
 ├── results/                  # CSV result tables (see "Results files" below)
-│   └── external_lndb/        # external-validation raw and summary tables (111 LNDb scans)
 ├── analysis/                 # pre-registered statistical analysis and its outputs
 │   ├── prereg_analysis.py    # H1–H4 tests, bootstrap CIs, BH-FDR, McNemar, Wilson CIs
 │   ├── prereg_analysis.json  # machine-readable analysis output
@@ -95,10 +94,11 @@ review. Cite this archive and the OSF protocol if you use the code, prompts or r
 | `results/sensitivity_summary.csv` | 9 | Case-mean Dice, H1 ΔDice (95% CI), p, positive/negative/zero counts and detection for each model × reference definition |
 | `results/sensitivity_pairs.csv` | 45 | Pair-level (E1–E5 vs C1–C5) sensitivity results for each model × reference definition |
 | `results/sensitivity_summary.json` | — | Machine-readable summary plus row-level agreement checks between the sensitivity run and the primary results |
-| `results/external_lndb/raw_results_external.csv` | 6,660 | External validation: one row per model × LNDb scan × prompt |
-| `results/external_lndb/external_summary.csv` | 3 | External case-mean Dice (95% CI), H1 ΔDice (95% CI), p, positive/negative/zero counts and detection |
-| `results/external_lndb/external_vs_main.csv`, `external_pairs.csv` | 3 / 15 | Main-vs-external comparison and pair-level external results |
-| `results/external_lndb/samples_lndb.csv` | 111 | External-validation scan manifest (LNDb training scans with ≥2-reader consensus) |
+| `results/raw_results_external.csv` | 6,660 | External validation: one row per model × LNDb scan × prompt |
+| `results/external_summary.csv` | 3 | External case-mean Dice (95% CI), H1 ΔDice (95% CI), p, positive/negative/zero counts and detection |
+| `results/external_summary.json` | — | External-validation machine-readable summary |
+| `results/external_vs_main.csv`, `external_pairs.csv` | 3 / 15 | Main-vs-external comparison and pair-level external results |
+| `results/samples_lndb.csv` | 111 | External-validation scan manifest (LNDb training scans with ≥2-reader consensus) |
 | `results/samples_100.csv` | 300 | Primary sampled cases (seed 42; local path columns removed) |
 | `results/lidc_gt_manifest.csv` | 300 | Reference-standard QC: readers, inter-reader Dice, texture rating, mask volumes, matching distance |
 | `results/agg_<model>_<table>.csv` | per model | Aggregated Table 1 (main), Table 2 (paired), Table 3 (stratified), clinical consequences |
@@ -131,7 +131,7 @@ outcomes.
 7. **External validation (LNDb):** obtain the LNDb training CTs and masks as described in
    `scripts/prepare_lndb_external.py`, then run `scripts/run_external.py --model <model>
    --data-dir external/lndb` for the three models and `scripts/analyze_external.py` to produce
-   `results/external_lndb/*`.
+   `results/external_*` files and `results/samples_lndb.csv` (all stored flat in `results/`).
 8. **Aggregation and analysis:** run `aggregate.py` per model (save each model's four tables
    under distinct names), then `python analysis/prereg_analysis.py`; text-plus-box summaries:
    `python scripts/analyze_box_text.py --csv results/box_results.csv`.
