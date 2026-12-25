@@ -58,6 +58,31 @@ def _resolve_ckpt(explicit, cfg_attr, relpath):
     return str(p) if p.exists() else None
 
 
+def _tensors_to_np(masks, scores=None):
+    """把 processor 返回的 GPU torch 张量 / list / tuple 统一转成 numpy。
+
+    masks: (N,H,W) 或 (N,1,H,W)（会自动去掉单通道维）；scores: 一维 float。
+    """
+    def cv(x):
+        if hasattr(x, "detach"):
+            return x.detach().float().cpu().numpy()
+        if isinstance(x, (list, tuple)):
+            return [cv(v) for v in x]
+        return x
+
+    m = cv(masks)
+    if isinstance(m, (list, tuple)):
+        m = np.stack([np.asarray(v) for v in m])
+    else:
+        m = np.asarray(m)
+    if m.ndim == 4 and m.shape[1] == 1:
+        m = m[:, 0]
+    s = cv(scores) if scores is not None else None
+    if s is not None:
+        s = np.asarray(s, dtype=np.float32).ravel()
+    return m, s
+
+
 def _use_repo(repo, purge=("sam3",)):
     """让某仓库自带的 `sam3` 包优先：插到 sys.path 最前，并清掉已缓存的同名模块。
 
@@ -385,6 +410,7 @@ class MedSam3Adapter(BaseAdapter):
             masks, scores = out.get("masks"), out.get("scores")
             if masks is None or len(masks) == 0:
                 return np.zeros((h, w), dtype=bool), "empty", 0
+            masks, scores = _tensors_to_np(masks, scores)
             from metrics import best_mask
             m = np.squeeze(best_mask(masks, scores)).astype(bool)
             if m.shape != (h, w):
