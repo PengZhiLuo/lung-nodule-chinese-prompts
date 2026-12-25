@@ -16,7 +16,7 @@ doi: "10.5281/zenodo.25530919"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25530919"
-    description: "Zenodo concept DOI; archived releases v1.0.0 (version DOI 10.5281/zenodo.25530920) and v1.1.0"
+    description: "Zenodo concept DOI; archived releases v1.0.0 (version DOI 10.5281/zenodo.25530920) and v1.1.0 (version DOI 10.5281/zenodo.25620156)"
   - type: doi
     value: "10.17605/OSF.IO/KG3V4"
     description: "OSF pre-registration (protocol, locked prompts, analysis plan)"

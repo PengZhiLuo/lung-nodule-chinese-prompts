@@ -158,5 +158,4 @@ LIDC-IDRI/LUNA16 annotations remain subject to TCIA data-use terms and are not r
 
 See `CITATION.cff`. Please cite the OSF registration (https://doi.org/10.17605/OSF.IO/KG3V4) and
 the Zenodo archive: concept DOI [10.5281/zenodo.25530919](https://doi.org/10.5281/zenodo.25530919);
-v1.0.0 version DOI 10.5281/zenodo.25530920; v1.1.0 version DOI is recorded on the Zenodo record
-after release.
+v1.1.0 version DOI 10.5281/zenodo.25620156 (v1.0.0 version DOI 10.5281/zenodo.25530920).
